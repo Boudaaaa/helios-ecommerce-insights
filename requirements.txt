@@ -1,0 +1,18 @@
+# ============================================================
+# Helios E-Commerce Insights - Python Dependencies
+# ------------------------------------------------------------
+# Installation : pip install -r requirements.txt
+# ============================================================
+
+# Database connector
+pymysql>=1.0.0
+
+# Data manipulation
+pandas>=1.3.0
+numpy>=1.21.0
+
+# Machine Learning
+scikit-learn>=1.0.0
+
+# Optional : visualisations en console pour le debug
+# matplotlib>=3.4.0
